@@ -20,7 +20,7 @@ git push -u origin main
 ## Build image and start container
 In WSL/VS Code Terminal:
 ```bash
-docker rm -f /fastapi_calculator && docker compose up --build
+docker compose up --build
 ```
 
 In Browser, go to:
